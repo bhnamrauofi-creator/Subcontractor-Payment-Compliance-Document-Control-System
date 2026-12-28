@@ -1,0 +1,8 @@
+# Recoverable local backups (not published)
+work/backup/
+
+# Generated QA copies and caches
+work/qa_out/
+work/__pycache__/
+work/precheck*.log
+work/qa.exit
